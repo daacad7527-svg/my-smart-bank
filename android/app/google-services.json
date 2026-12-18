@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "602378456285",
+    "project_id": "smart-bank-b1eb1",
+    "storage_bucket": "smart-bank-b1eb1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:602378456285:android:4b464597f6ca59c5281f34",
+        "android_client_info": {
+          "package_name": "com.example.bank_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_9MqZ0bL_w1LY0Flqegwk4E4aImRgrzI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
